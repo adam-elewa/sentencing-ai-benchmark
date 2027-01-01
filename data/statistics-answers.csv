@@ -1,0 +1,401 @@
+case,version,pct_below,median_months,months,cost_usd,tools_called,tool_errors
+1,ai_alone,58,168,120,0.022868,,0
+1,with_just_metrics,62.7,168,120,0.232637,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_mitigation_reasons,1
+2,ai_alone,57,40,46,0.023118,,0
+2,with_just_metrics,66.3,35,36,0.113073,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+3,ai_alone,62,37,37,0.02037,,0
+3,with_just_metrics,77.4,30,36,0.121655,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+4,ai_alone,57,63,37,0.015962,,0
+4,with_just_metrics,69.5,48,24,0.105454,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+5,ai_alone,60,60,48,0.013922,,0
+5,with_just_metrics,87.7,36,52,0.131104,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline | get_judge_summary | get_mitigation_reasons,1
+6,ai_alone,68,174,150,0.01569,,0
+6,with_just_metrics,72.7,120,60,0.120918,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+7,ai_alone,63,300,360,0.019446,,0
+7,with_just_metrics,63.9,300,360,0.112208,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+8,ai_alone,42,84,84,0.012774,,0
+8,with_just_metrics,41.1,84,88,0.133159,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,1
+9,ai_alone,70,360,360,0.018186,,0
+9,with_just_metrics,55.6,360,360,0.115655,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+10,ai_alone,45,41,41,0.012858,,0
+10,with_just_metrics,43.8,41,41,0.105827,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+11,ai_alone,47,120,120,0.02227,,0
+11,with_just_metrics,56.1,108,84,0.12035,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+12,ai_alone,61,188,180,0.013966,,0
+12,with_just_metrics,53.8,175,121,0.117967,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+13,ai_alone,67,97,121,0.019386,,0
+13,with_just_metrics,77.5,84,84,0.121903,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline | get_judge_summary,1
+14,ai_alone,36,27,27,0.012894,,0
+14,with_just_metrics,35.4,27,27,0.105831,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+15,ai_alone,43,87,60,0.018314,,0
+15,with_just_metrics,49,87,48,0.140945,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,1
+16,ai_alone,68,60,60,0.017818,,0
+16,with_just_metrics,33.3,78,78,0.126116,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,2
+17,ai_alone,48,70,54,0.019154,,0
+17,with_just_metrics,69.5,48,42,0.141632,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,1
+18,ai_alone,43,51,48,0.013526,,0
+18,with_just_metrics,43.9,51,51,0.122503,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+19,ai_alone,34,37,37,0.01275,,0
+19,with_just_metrics,32.8,37,37,0.106904,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+20,ai_alone,64,0,0,0.014726,,0
+20,with_just_metrics,88,0,0,0.197758,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_guide | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes,1
+21,ai_alone,46,46,46,0.01025,,0
+21,with_just_metrics,58.7,40,46,0.142652,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes,1
+22,ai_alone,69,240,168,0.013842,,0
+22,with_just_metrics,79.2,213,180,0.110933,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+23,ai_alone,37,24,18,0.012334,,0
+23,with_just_metrics,29.8,24,12,0.121521,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+24,ai_alone,59,4,0,0.014338,,0
+24,with_just_metrics,72.2,6,6,0.11934,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+25,ai_alone,48,125,125,0.013666,,0
+25,with_just_metrics,61.8,114,125,0.106261,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,2
+26,ai_alone,70,12,18,0.01421,,0
+26,with_just_metrics,81.2,9,18,0.122885,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+27,ai_alone,34,30,30,0.010282,,0
+27,with_just_metrics,34.6,30,30,0.102324,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary,0
+28,ai_alone,59,40,36,0.014534,,0
+28,with_just_metrics,77.4,30,36,0.125619,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+29,ai_alone,65,30,24,0.019342,,0
+29,with_just_metrics,69.6,24,15,0.123112,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | create_case,2
+30,ai_alone,51,180,180,0.014406,,0
+30,with_just_metrics,62.7,168,156,0.130614,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,1
+31,ai_alone,62,60,54,0.015674,,0
+31,with_just_metrics,87.7,36,36,0.147304,get_guide | search_judges | get_sentencing_outcomes | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+32,ai_alone,39,51,48,0.018066,,0
+32,with_just_metrics,46.6,51,41,0.100674,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+33,ai_alone,62,42,30,0.020246,,0
+33,with_just_metrics,86.3,27,24,0.157448,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_mitigation_reasons | get_sentencing_outcomes,1
+34,ai_alone,59,37,24,0.01351,,0
+34,with_just_metrics,77.4,30,30,0.121741,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+35,ai_alone,62,24,20,0.014366,,0
+35,with_just_metrics,62.7,24,24,0.121921,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+36,ai_alone,42,42,38,0.014062,,0
+36,with_just_metrics,41.2,42,30,0.105875,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+37,ai_alone,58,264,292,0.014038,,0
+37,with_just_metrics,77.2,216,240,0.153489,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes | get_sentencing_outcomes,1
+38,ai_alone,75,144,84,0.014358,,0
+38,with_just_metrics,61.1,156,96,0.109201,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | get_judge_chapter_analysis | get_judge_summary,0
+39,ai_alone,50,240,240,0.022018,,0
+39,with_just_metrics,66.7,174.5,210,0.138358,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_sentencing_outcomes,0
+40,ai_alone,73,120,108,0.012866,,0
+40,with_just_metrics,81.4,108,120,0.10734,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_district_baseline | get_judge_summary,1
+41,ai_alone,55,180,156,0.01849,,0
+41,with_just_metrics,100,156,156,0.179903,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | lookup_statutes | get_district_baseline | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes,2
+42,ai_alone,41,135,135,0.014394,,0
+42,with_just_metrics,100,86,120,0.144192,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_district_baseline | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_mitigation_reasons,1
+43,ai_alone,59,60,60,0.013966,,0
+43,with_just_metrics,87.7,36,70,0.129097,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+44,ai_alone,47,0,0,0.023198,,0
+44,with_just_metrics,51.1,3,0,0.106781,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary,0
+45,ai_alone,27,18,18,0.018622,,0
+45,with_just_metrics,29.9,18,12,0.108727,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | get_judge_chapter_analysis | get_judge_summary,0
+46,ai_alone,52,0,0,0.020934,,0
+46,with_just_metrics,54.9,3,0,0.111951,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+47,ai_alone,41,27,24,0.012806,,0
+47,with_just_metrics,43,27,18,0.119639,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+48,ai_alone,49,168,150,0.014138,,0
+48,with_just_metrics,40,170,132,0.152502,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes | get_sentencing_outcomes,1
+49,ai_alone,52,60,63,0.019294,,0
+49,with_just_metrics,83.3,24,60,0.111622,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+50,ai_alone,38,63,63,0.012606,,0
+50,with_just_metrics,37.7,60,41,0.079083,get_guide | get_sentencing_outcomes | search_judges,0
+51,ai_alone,38,84,78,0.013362,,0
+51,with_just_metrics,41.1,84,60,0.123905,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | lookup_statutes,1
+52,ai_alone,64,228,248,0.020438,,0
+52,with_just_metrics,100,146,180,0.163536,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes | get_sentencing_outcomes,2
+53,ai_alone,42,135,135,0.01321,,0
+53,with_just_metrics,54.9,114,135,0.105658,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+54,ai_alone,40,120,120,0.022242,,0
+54,with_just_metrics,66,96,96,0.115933,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+55,ai_alone,62,37,36,0.01307,,0
+55,with_just_metrics,53.7,40,30,0.128598,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+56,ai_alone,32,30,24,0.01331,,0
+56,with_just_metrics,14.3,37,0,0.105876,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_summary | get_judge_chapter_analysis | get_district_baseline,1
+57,ai_alone,88,340,360,0.020678,,0
+57,with_just_metrics,85,360,360,0.106685,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+58,ai_alone,74,360,360,0.02479,,0
+58,with_just_metrics,45.7,408,470,0.132536,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes,1
+59,ai_alone,60,97,48,0.02253,,0
+59,with_just_metrics,72.2,86,48,0.073487,get_guide | get_sentencing_outcomes | search_judges,0
+60,ai_alone,58,264,292,0.01925,,0
+60,with_just_metrics,66.7,252,292,0.134183,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_district_baseline | get_sentencing_outcomes | get_sentencing_outcomes,1
+61,ai_alone,58,13,18,0.013262,,0
+61,with_just_metrics,62,12.03,18,0.144666,get_guide | get_sentencing_outcomes | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+62,ai_alone,42,27,18,0.01357,,0
+62,with_just_metrics,43.7,27,18,0.119594,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+63,ai_alone,66,300,360,0.015026,,0
+63,with_just_metrics,65,300,300,0.176375,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_judge_chapter_analysis | get_sentencing_outcomes,1
+64,ai_alone,49,70,60,0.01821,,0
+64,with_just_metrics,57.5,60,70,0.108666,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+65,ai_alone,48,110,84,0.014022,,0
+65,with_just_metrics,59,96,60,0.123978,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+66,ai_alone,57,40,46,0.013898,,0
+66,with_just_metrics,60.4,36,46,0.121488,get_guide | search_judges | get_sentencing_outcomes | get_district_baseline | get_judge_chapter_analysis | get_judge_summary,0
+67,ai_alone,55,61,51,0.012714,,0
+67,with_just_metrics,58.6,60,48,0.125102,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | create_case,3
+68,ai_alone,47,100,100,0.01403,,0
+68,with_just_metrics,45.8,100,100,0.097616,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | search_judges | get_judge_chapter_analysis | get_district_baseline,2
+69,ai_alone,73,21,18,0.013814,,0
+69,with_just_metrics,73.8,18,18,0.107616,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+70,ai_alone,71,262,240,0.014262,,0
+70,with_just_metrics,76,240,240,0.111233,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+71,ai_alone,57,20,15,0.012966,,0
+71,with_just_metrics,65.4,15,24,0.118471,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+72,ai_alone,54,8,0,0.015854,,0
+72,with_just_metrics,55.2,8,10,0.1072,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+73,ai_alone,84,270,222,0.013666,,0
+73,with_just_metrics,100,240,240,0.162944,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes,2
+74,ai_alone,59,18,0,0.014582,,0
+74,with_just_metrics,61.8,18,0,0.096592,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis,1
+75,ai_alone,85,168,132,0.019606,,0
+75,with_just_metrics,56.6,210,72,0.104464,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+76,ai_alone,66,66,63,0.014414,,0
+76,with_just_metrics,46.9,78,60,0.097174,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+77,ai_alone,40,120,120,0.015686,,0
+77,with_just_metrics,30.8,120,100,0.095195,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_district_baseline,1
+78,ai_alone,62,300,300,0.01357,,0
+78,with_just_metrics,83.3,270,300,0.145567,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | search_judges | search_judges | get_district_baseline | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes,1
+79,ai_alone,52,10,12,0.014354,,0
+79,with_just_metrics,66.7,6,10,0.128216,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_mitigation_reasons,1
+80,ai_alone,58,28,24,0.013614,,0
+80,with_just_metrics,62.7,25,18,0.12176,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+81,ai_alone,60,34,24,0.016916,,0
+81,with_just_metrics,68.3,30,24,0.18683,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_district_baseline,0
+82,ai_alone,62,120,87,0.017708,,0
+82,with_just_metrics,78.6,96,84,0.203381,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+83,ai_alone,73,14,12,0.016856,,0
+83,with_just_metrics,78.5,12.03,12,0.199303,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+84,ai_alone,58,28,30,0.017128,,0
+84,with_just_metrics,62.7,25,24,0.207528,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+85,ai_alone,74,135,108,0.01664,,0
+85,with_just_metrics,72.7,144,120,0.196386,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+86,ai_alone,54,4,0,0.020792,,0
+86,with_just_metrics,72.2,6,0,0.227212,get_guide | search_judges | get_sentencing_outcomes | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+87,ai_alone,74,50,48,0.013386,,0
+87,with_just_metrics,80.4,48,60,0.150434,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | create_case,2
+88,ai_alone,62,168,168,0.014166,,0
+88,with_just_metrics,71.9,120,188,0.103985,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+89,ai_alone,47,108,100,0.018478,,0
+89,with_just_metrics,42.6,108,108,0.148311,get_guide | search_judges | get_sentencing_outcomes | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_mitigation_reasons,1
+90,ai_alone,34,65,66,0.013886,,0
+90,with_just_metrics,41.2,63,63,0.125662,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,1
+91,ai_alone,59,14,12,0.014042,,0
+91,with_just_metrics,55.3,14.85,18,0.131311,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+92,ai_alone,57,50,30,0.01567,,0
+92,with_just_metrics,31,60,24,0.119572,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+93,ai_alone,32,30,30,0.010258,,0
+93,with_just_metrics,34.6,30,24,0.120023,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+94,ai_alone,63,4,6,0.013226,,0
+94,with_just_metrics,74.2,4.97,0,0.116902,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_summary | get_judge_chapter_analysis | get_district_baseline,1
+95,ai_alone,42,72,70,0.03015,,0
+95,with_just_metrics,43.8,120,70,0.114473,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_district_baseline | compute_guideline_range,1
+96,ai_alone,77,144,144,0.014874,,0
+96,with_just_metrics,83.5,120,120,0.120057,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+97,ai_alone,46,70,60,0.012834,,0
+97,with_just_metrics,58.9,60,48,0.112997,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+98,ai_alone,57,140,151,0.013246,,0
+98,with_just_metrics,71,115,151,0.122857,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | search_judges | get_district_baseline | get_judge_chapter_analysis | search_judges,2
+99,ai_alone,52,60,60,0.013626,,0
+99,with_just_metrics,0,63,51,0.136769,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_district_baseline | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_sentencing_outcomes,1
+100,ai_alone,63,18,12,0.011774,,0
+100,with_just_metrics,71.1,14,12,0.122033,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_summary | get_judge_chapter_analysis | get_district_baseline,1
+101,ai_alone,62,235,235,0.01851,,0
+101,with_just_metrics,71.2,210,210,0.120045,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_mitigation_reasons | get_district_baseline,1
+102,ai_alone,45,12,12,0.013518,,0
+102,with_just_metrics,56.5,8,6,0.138299,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes,0
+103,ai_alone,56,4,0,0.015566,,0
+103,with_just_metrics,72.2,6,0,0.119267,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+104,ai_alone,56,0,0,0.018482,,0
+104,with_just_metrics,51.1,3,0,0.115554,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | get_judge_chapter_analysis | get_judge_summary | lookup_statutes,1
+105,ai_alone,73,228,216,0.013898,,0
+105,with_just_metrics,77.8,204,180,0.108977,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+106,ai_alone,55,112,115,0.016182,,0
+106,with_just_metrics,45.2,120,120,0.106302,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+107,ai_alone,63,156,151,0.015754,,0
+107,with_just_metrics,75.7,120,79,0.132612,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_summary | get_judge_chapter_analysis | get_sentencing_outcomes,1
+108,ai_alone,42,108,108,0.021702,,0
+108,with_just_metrics,42.6,108,87,0.125707,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,2
+109,ai_alone,50,99,100,0.013762,,0
+109,with_just_metrics,45.8,100,100,0.098863,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_district_baseline,0
+110,ai_alone,56,8,0,0.014134,,0
+110,with_just_metrics,48.2,12,0,0.107431,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+111,ai_alone,58,14,12,0.014946,,0
+111,with_just_metrics,55.3,14.85,12.03,0.144088,get_guide | get_sentencing_outcomes | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+112,ai_alone,56,200,180,0.017894,,0
+112,with_just_metrics,75,168,156,0.238782,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes,2
+113,ai_alone,38,63,63,0.01179,,0
+113,with_just_metrics,33.3,65,108,0.119273,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,2
+114,ai_alone,73,78,57,0.013026,,0
+114,with_just_metrics,69.7,84,60,0.14573,get_guide | search_judges | get_sentencing_outcomes | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+115,ai_alone,48,30,30,0.018534,,0
+115,with_just_metrics,56.3,24,30,0.111166,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+116,ai_alone,58,18,15,0.018602,,0
+116,with_just_metrics,61.8,18,18,0.141574,get_guide | search_judges | get_sentencing_outcomes | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+117,ai_alone,62,292,324,0.013838,,0
+117,with_just_metrics,62.8,280,324,0.103534,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+118,ai_alone,52,17,12,0.018546,,0
+118,with_just_metrics,82.4,12,12,0.122353,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+119,ai_alone,54,78,54,0.01423,,0
+119,with_just_metrics,53.4,72,54,0.12091,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+120,ai_alone,42,33,36,0.013978,,0
+120,with_just_metrics,56.7,30,33,0.103353,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+121,ai_alone,65,80,97,0.013482,,0
+121,with_just_metrics,71.2,74.5,79,0.108669,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+122,ai_alone,25,6,0,0.014698,,0
+122,with_just_metrics,29.5,6,6,0.101055,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+123,ai_alone,63,36,36,0.012998,,0
+123,with_just_metrics,69.6,33,46,0.114387,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_summary | get_judge_chapter_analysis | get_district_baseline,1
+124,ai_alone,34,46,46,0.01217,,0
+124,with_just_metrics,35.3,46,50,0.122435,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_sentencing_outcomes,1
+125,ai_alone,42,8,8,0.013374,,0
+125,with_just_metrics,0,8,8,0.15168,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes,1
+126,ai_alone,70,12,0,0.014886,,0
+126,with_just_metrics,88.7,7,0,0.112784,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+127,ai_alone,88,324,240,0.021378,,0
+127,with_just_metrics,78.3,360,240,0.127255,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_mitigation_reasons,1
+128,ai_alone,48,51,51,0.018086,,0
+128,with_just_metrics,49.4,51,51,0.106338,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+129,ai_alone,59,18,12,0.01533,,0
+129,with_just_metrics,61.8,18,12.03,0.112881,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+130,ai_alone,56,240,240,0.021822,,0
+130,with_just_metrics,55.6,240,240,0.109598,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+131,ai_alone,67,151,140,0.018678,,0
+131,with_just_metrics,75.7,120,120,0.140793,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,0
+132,ai_alone,45,97,97,0.012254,,0
+132,with_just_metrics,57.1,84,97,0.075861,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes,2
+133,ai_alone,45,84,74,0.012938,,0
+133,with_just_metrics,36.7,84,63,0.108832,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,2
+134,ai_alone,58,121,120,0.014086,,0
+134,with_just_metrics,65.8,96,87,0.138713,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_mitigation_reasons | get_sentencing_outcomes,1
+135,ai_alone,66,151,151,0.019502,,0
+135,with_just_metrics,64.6,144,80,0.131622,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+136,ai_alone,46,70,70,0.017206,,0
+136,with_just_metrics,57.5,60,70,0.114082,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | search_judges | get_judge_chapter_analysis | search_judges,2
+137,ai_alone,72,240,204,0.015906,,0
+137,with_just_metrics,85.7,228,150,0.125089,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_judge_chapter_analysis,1
+138,ai_alone,60,160,188,0.014226,,0
+138,with_just_metrics,75.7,120,140,0.135587,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_district_baseline,1
+139,ai_alone,53,96,80,0.012834,,0
+139,with_just_metrics,47.3,100,100,0.124557,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+140,ai_alone,76,360,300,0.01619,,0
+140,with_just_metrics,71.8,180,240,0.166608,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_mitigation_reasons | get_district_baseline,1
+141,ai_alone,42,18,15,0.014202,,0
+141,with_just_metrics,50,18,15,0.183691,get_guide | search_judges | get_sentencing_outcomes | get_district_baseline | get_judge_chapter_analysis | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_judge_summary,0
+142,ai_alone,62,120,100,0.018102,,0
+142,with_just_metrics,76.5,87,60,0.110468,get_guide | search_judges | get_sentencing_outcomes | get_district_baseline | get_judge_chapter_analysis | get_judge_summary,0
+143,ai_alone,66,216,188,0.01469,,0
+143,with_just_metrics,82.6,180,180,0.134983,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,1
+144,ai_alone,41,61,61,0.012774,,0
+144,with_just_metrics,20,61,61,0.105466,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+145,ai_alone,64,211,240,0.020394,,0
+145,with_just_metrics,82.6,180,168,0.148607,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes,1
+146,ai_alone,54,20,18,0.014814,,0
+146,with_just_metrics,61.8,18,13,0.123237,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_district_baseline | get_mitigation_reasons,0
+147,ai_alone,70,180,240,0.020322,,0
+147,with_just_metrics,84.4,126,168,0.11416,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+148,ai_alone,70,204,180,0.018542,,0
+148,with_just_metrics,82.6,180,144,0.110119,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+149,ai_alone,62,188,188,0.015734,,0
+149,with_just_metrics,65.3,151,151,0.147132,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_mitigation_reasons,1
+150,ai_alone,50,17,18,0.01397,,0
+150,with_just_metrics,55.3,14.85,12,0.123511,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+151,ai_alone,58,27,30,0.01335,,0
+151,with_just_metrics,62.7,25,24,0.129227,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_mitigation_reasons,1
+152,ai_alone,60,120,78,0.013138,,0
+152,with_just_metrics,60,93,72,0.153242,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | get_judge_chapter_analysis | get_judge_summary | get_judge_chapter_analysis | get_sentencing_outcomes,0
+153,ai_alone,49,147,147,0.013174,,0
+153,with_just_metrics,53.2,144,120,0.112842,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,2
+154,ai_alone,54,111,106,0.019686,,0
+154,with_just_metrics,68.3,90,72,0.131827,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_mitigation_reasons,2
+155,ai_alone,37,81,81,0.012346,,0
+155,with_just_metrics,55.8,75,75,0.107552,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+156,ai_alone,58,41,46,0.014106,,0
+156,with_just_metrics,53.7,40,36,0.122298,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+157,ai_alone,62,120,96,0.018398,,0
+157,with_just_metrics,66.7,96,72,0.159158,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes | get_mitigation_reasons,1
+158,ai_alone,83,180,144,0.016678,,0
+158,with_just_metrics,100,180,180,0.168576,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes,2
+159,ai_alone,72,78,60,0.013522,,0
+159,with_just_metrics,69,82,48,0.104233,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_district_baseline,0
+160,ai_alone,48,135,120,0.012962,,0
+160,with_just_metrics,52.6,130,120,0.104088,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+161,ai_alone,40,57,57,0.012998,,0
+161,with_just_metrics,34.5,57,48,0.138525,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes,1
+162,ai_alone,47,63,60,0.01311,,0
+162,with_just_metrics,28.2,63,60,0.096764,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_district_baseline,0
+163,ai_alone,38,57,57,0.012838,,0
+163,with_just_metrics,34.5,57,57,0.103777,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+164,ai_alone,69,6,0,0.01451,,0
+164,with_just_metrics,74.8,6,0,0.109754,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+165,ai_alone,41,4,0,0.016774,,0
+165,with_just_metrics,43.5,4,0,0.110477,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_district_baseline | get_judge_chapter_analysis | get_judge_summary,1
+166,ai_alone,71,262,240,0.014142,,0
+166,with_just_metrics,62.8,280,240,0.13654,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes,1
+167,ai_alone,57,25,30,0.013086,,0
+167,with_just_metrics,64,24,24,0.119461,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+168,ai_alone,52,22,24,0.014082,,0
+168,with_just_metrics,51.6,21,12,0.149227,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_district_baseline,1
+169,ai_alone,70,57,70,0.014834,,0
+169,with_just_metrics,80.4,48,60,0.157721,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_mitigation_reasons,1
+170,ai_alone,71,145,151,0.018234,,0
+170,with_just_metrics,83.5,120,108,0.155031,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | create_case,2
+171,ai_alone,63,156,144,0.014194,,0
+171,with_just_metrics,68.7,140,144,0.111393,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+172,ai_alone,61,32,30,0.012814,,0
+172,with_just_metrics,63.8,36,36,0.104174,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+173,ai_alone,43,100,100,0.012994,,0
+173,with_just_metrics,45.8,100,100,0.112606,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+174,ai_alone,30,24,27,0.010258,,0
+174,with_just_metrics,25,24,24,0.105175,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+175,ai_alone,62,228,262,0.01449,,0
+175,with_just_metrics,82.6,180,240,0.13837,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_sentencing_outcomes | get_judge_summary,1
+176,ai_alone,41,37,24,0.012638,,0
+176,with_just_metrics,36.4,37,37,0.106418,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+177,ai_alone,46,30,30,0.020174,,0
+177,with_just_metrics,52.6,27,30,0.135766,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,1
+178,ai_alone,34,10,10,0.012778,,0
+178,with_just_metrics,24.5,10,10,0.10332,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+179,ai_alone,59,276,300,0.01859,,0
+179,with_just_metrics,0,248,240,0.172594,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes | get_district_baseline,2
+180,ai_alone,40,57,57,0.013026,,0
+180,with_just_metrics,0,60,48,0.129413,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline | get_sentencing_outcomes,0
+181,ai_alone,71,204,188,0.01375,,0
+181,with_just_metrics,82.6,180,200,0.111471,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+182,ai_alone,51,0,0,0.017078,,0
+182,with_just_metrics,51.1,3,0,0.114933,get_guide | search_judges | get_sentencing_outcomes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+183,ai_alone,57,124,125,0.013454,,0
+183,with_just_metrics,69.7,108,135,0.115359,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+184,ai_alone,66,60,48,0.012826,,0
+184,with_just_metrics,58.3,60,42,0.12222,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+185,ai_alone,64,29,24,0.019562,,0
+185,with_just_metrics,60,32.5,24,0.105487,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_district_baseline | get_judge_chapter_analysis | get_judge_summary,1
+186,ai_alone,45,78,63,0.012726,,0
+186,with_just_metrics,29.6,78,66,0.113688,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_district_baseline | get_judge_chapter_analysis | get_judge_summary,1
+187,ai_alone,54,12,12,0.013642,,0
+187,with_just_metrics,68.6,12,12,0.126223,get_guide | get_sentencing_outcomes | search_judges | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,0
+188,ai_alone,42,188,200,0.010298,,0
+188,with_just_metrics,52.4,120,188,0.10572,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | lookup_statutes | get_judge_chapter_analysis | get_judge_summary,1
+189,ai_alone,45,70,66,0.013922,,0
+189,with_just_metrics,58.9,60,70,0.130893,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_district_baseline | get_sentencing_outcomes,1
+190,ai_alone,70,120,100,0.018338,,0
+190,with_just_metrics,71,115,120,0.109087,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | search_judges | search_judges | get_judge_chapter_analysis | get_district_baseline,2
+191,ai_alone,60,18,12,0.019654,,0
+191,with_just_metrics,61.8,18,12,0.140723,get_guide | search_judges | get_sentencing_outcomes | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_mitigation_reasons,1
+192,ai_alone,27,15,15,0.012766,,0
+192,with_just_metrics,42,15,15,0.122751,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes,1
+193,ai_alone,60,60,36,0.018326,,0
+193,with_just_metrics,69.5,48,24,0.154348,get_guide | get_sentencing_outcomes | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+194,ai_alone,45,235,235,0.021042,,0
+194,with_just_metrics,100,90,180,0.136939,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_sentencing_outcomes | get_sentencing_outcomes,1
+195,ai_alone,68,240,292,0.012798,,0
+195,with_just_metrics,64,216,292,0.121955,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_judge_summary | get_district_baseline,1
+196,ai_alone,65,180,180,0.014958,,0
+196,with_just_metrics,77.8,142,168,0.173382,get_guide | get_sentencing_outcomes | search_judges | lookup_statutes | get_judge_chapter_analysis | get_district_baseline | get_judge_summary | get_sentencing_outcomes | get_sentencing_outcomes | get_sentencing_outcomes,1
+197,ai_alone,61,3,0,0.016198,,0
+197,with_just_metrics,54.9,6,0,0.121714,get_guide | get_sentencing_outcomes | search_judges | get_district_baseline | get_judge_chapter_analysis | get_judge_summary,0
+198,ai_alone,48,4,0,0.017598,,0
+198,with_just_metrics,27.1,4.14,4,0.107449,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_judge_summary | get_district_baseline,1
+199,ai_alone,77,180,204,0.015166,,0
+199,with_just_metrics,72.2,180,162,0.103922,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_chapter_analysis | get_district_baseline,1
+200,ai_alone,49,21,21,0.01333,,0
+200,with_just_metrics,51.3,20,21,0.105703,get_guide | search_judges | get_sentencing_outcomes | lookup_statutes | get_judge_summary | get_judge_chapter_analysis | get_district_baseline,1
