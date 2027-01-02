@@ -41,7 +41,7 @@ We follow the Commission's rules:
 
 Below-range rate: we also compare the national share of people sentenced below the guideline range. The
 Commission's rate comes from the yearly packets through 2017, and from Sourcebook Table 29 from 2018.
- We do not expect an exact match. We compare each sentence with the person's own range. The Commission
+We do not expect an exact match. We compare each sentence with the person's own range. The Commission
 also uses the court's stated reasons and leaves out incomplete files.
 
 
