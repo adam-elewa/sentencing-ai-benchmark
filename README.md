@@ -5,10 +5,13 @@
 | Question | Result | Details |
 |---|---|---|
 | **Is the data right?** | All 4,188 figures we compared with the Commission's yearly reports match exactly | [Data checks](validation/README.md) |
+| **Are cases matched to the right docket?** | The guideline in our records agrees with the public plea agreement in 147 of 150 cases | [Docket matching](validation/README.md#docket-matching) |
 | **Does it help AI predict a judge's reasons?** | The AI caught 51% of the reasons judges cited, up from 38% without Just Metrics | [Test 1](#1-judges-reasons) |
 | **Does it help AI get sentencing statistics right?** | The AI's average miss on the below-range rate fell from 8.8 points to zero | [Test 2](#2-sentencing-statistics) |
 
-It did not clearly help the AI predict an individual defendant's sentence. See [Test 2](#2-sentencing-statistics) and [Limits](#limits).
+Just Metrics did not clearly help the AI predict an individual defendant's sentence. See [Test 2](#2-sentencing-statistics) and [Limits](#limits).
+
+**How we identify the judge.** The Commission's data does not name the judge. We match its records to court dockets, using a method based on [JUSTFAIR](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0241381), a peer-reviewed study. JUSTFAIR's authors checked 157 of their own matches by hand and had the right judge in 154. We tested our docket matching against public plea agreements in New Jersey and Colorado. We have not measured how often our judge is right, and we know of [one kind of error](validation/README.md#judge-matching-a-known-error), so check the docket before relying on a single case.
 
 **Read more**
 
@@ -25,8 +28,9 @@ We compared our records with figures the Sentencing Commission publishes.
 |---|---|
 | The Commission's yearly reports, 2012 to 2025 | All 4,188 figures match exactly |
 | JSIN, the Commission's online tool | 7 of 12 profiles match on every figure. The other 5 differ by 1 to 4 people, and by 1 month or 1 percentage point at most |
+| Public plea agreements, 157 New Jersey and Colorado cases | Guideline agrees in 147 of 150, offense level in 117 of 152 |
 
-**[See the data checks](validation/README.md)**, with every figure, the Commission's PDFs and our code. They also cover a check of our docket matching against plea agreements, and [a known error in judge matching](validation/README.md#judge-matching-a-known-error).
+**[See the data checks](validation/README.md)**, with every figure, the Commission's PDFs and our code. They also cover [a known error in judge matching](validation/README.md#judge-matching-a-known-error).
 
 ## The AI tests
 

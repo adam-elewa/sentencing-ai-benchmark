@@ -7,7 +7,7 @@ Lawyers may cite these figures in court, so we compared our records with figures
 | **The Commission's yearly reports**, 2012 to 2025 | **All 4,188 figures match exactly** |
 | **The Commission's national below-range rate** | Within 1.3 percentage points every year |
 | **JSIN**, the Commission's online tool | 7 of 12 profiles match on every figure. The other 5 differ by 1 to 4 people, and by 1 month or 1 percentage point at most |
-| **Public plea agreements**, 77 New Jersey cases | Guideline agrees in 70 of 72, offense level in 60 of 74. No sign of a case matched to the wrong docket |
+| **Public plea agreements**, 157 New Jersey and Colorado cases | Guideline agrees in 147 of 150, offense level in 117 of 152. No sign of a case matched to the wrong docket |
 
 Results are from January 2, 2027. Just Metrics wrote and ran these tests.
 
@@ -66,18 +66,21 @@ We do not know for certain why five differ. Our yearly totals match the publishe
 
 ## Docket matching
 
-The Commission's records have no names or docket numbers, so we [match them to court dockets](../DATA.md#how-cases-are-matched-to-judges). To test the matching, we read public plea agreements from New Jersey, where they often state the guideline and offense level. Our matching does not use either one, so they are an independent check.
+The Commission's records have no names or docket numbers, so we [match them to court dockets](../DATA.md#how-cases-are-matched-to-judges). To test the matching, we read public plea agreements from New Jersey and Colorado, where they often state the guideline and offense level. Colorado's also estimate the criminal history category. Our matching does not use any of these, so they are an independent check.
 
-| Compared with the plea agreement | Agrees |
-|---|---:|
-| Guideline | 70 of 72 |
-| Offense level | 60 of 74 (81%) |
+| Agrees with the plea agreement | New Jersey, 77 cases | Colorado, 80 cases | If the matches were wrong |
+|---|---:|---:|---:|
+| Guideline | 70 of 72 | 77 of 78 | About 23% (Colorado) |
+| Offense level | 60 of 74 (81%) | 57 of 78 (73%) | 11% to 12% |
+| Criminal history category | Not compared | 70 of 79 (89%) | About 28% |
+| All three | Not compared | 51 of 77 (66%) | About 4% |
 
-- **If the matches were wrong,** the offense level would agree only about 12% of the time.
-- **The two guideline differences** are linked guidelines, where one sends the court to the other.
-- **The 14 level differences** all have the same or a linked guideline. A court can find a different level from the one in the agreement. We could explain some of the 14 from our records, but not all.
+- **The three guideline differences** are between closely related guidelines, such as drug offenses and drug offenses near a school.
+- **The 35 level differences** all have the same or a related guideline. An agreement is an estimate, and the court can find a different level. We could explain some of the differences from our records, but not all.
+- **The nine criminal history differences** are one or two categories apart. Colorado agreements say the category is tentative until the court reviews the defendant's record.
+- **No Colorado case differed on all three.**
 
-This covers one district, and only guilty pleas with a public agreement. It is not a national accuracy rate.
+This covers two districts, and only guilty pleas with a public agreement. It is not a national accuracy rate.
 
 ## Judge matching: a known error
 
@@ -85,6 +88,7 @@ This covers one district, and only guilty pleas with a public agreement. It is n
 
 - **Nationwide:** in about 2,500 of 296,000 cases we could check (0.9%), the judge we list was not serving on that court on the sentencing date. Most look like reassignments. About 250 are two judges with the same name.
 - **In the New Jersey cases:** the judge agreed with the initials on the plea agreement in 64 of 74. Seven were wrong by date. The other three may have been reassigned before sentencing.
+- **In the Colorado cases:** the initials could be read in 32 agreements, and the judge agreed in 31.
 - **The true rate is probably higher than 0.9%.** Dates cannot catch a case that moved between two judges who were both serving.
 - **Newer judges are affected most,** because they take over older cases. For a recently appointed judge, a large share of the cases can be someone else's.
 
