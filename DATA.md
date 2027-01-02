@@ -94,7 +94,7 @@ Lawyers may cite these numbers in court, so we test them. The tests calculate ea
 
 The code, method and every figure for the first two checks are in [`validation/`](validation/README.md). Those results are from January 2, 2027, and the third is from December 31, 2026. These are our own tests, not an outside audit.
 
-They do not measure how often the judge is right. The JUSTFAIR authors checked 157 of their matches and had the right judge in 154. We have not done the same check on ours, so look at the docket before citing a case.
+They do not measure how often the judge is right. The JUSTFAIR authors checked 157 of their matches and had the right judge in 154. We have not measured a full rate for ours. We do know that some cases list a judge who took over after sentencing, so look at the docket before citing a case. See [what we found](validation/README.md#judge-matching-a-known-error).
 
 ## How the sentencing rules are handled
 

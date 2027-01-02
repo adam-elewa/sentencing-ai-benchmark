@@ -26,7 +26,7 @@ We compared our records with figures the Sentencing Commission publishes.
 | The Commission's yearly reports, 2012 to 2025 | All 4,188 figures match exactly |
 | JSIN, the Commission's online tool | 7 of 12 profiles match on every figure. The other 5 differ by 1 to 4 people, and by 1 month or 1 percentage point at most |
 
-**[See the data checks](validation/README.md)**, with every figure, the Commission's PDFs and our code. They do not cover how often we matched the right judge, because the Commission does not name judges.
+**[See the data checks](validation/README.md)**, with every figure, the Commission's PDFs and our code. They also cover a check of our docket matching against plea agreements, and [a known error in judge matching](validation/README.md#judge-matching-a-known-error).
 
 ## The AI tests
 
@@ -131,7 +131,7 @@ Academics and prospective partners can ask for access to test Just Metrics direc
 - Neither AI test shows that using Just Metrics leads to lower sentences or better submissions.
 - Just Metrics is a lookup tool, so near-zero misses on the statistics are what it should produce. They show that its figures match the Commission's records and that the AI passes them on correctly.
 - Every test case ended below the range with at least one listed reason. The tests do not predict whether a judge will go below.
-- The Sentencing Commission does not name the judge. Just Metrics infers the judge from public court records, so some matches may be wrong. The statistics on similar defendants do not depend on those matches.
+- The Sentencing Commission does not name the judge. Just Metrics infers the judge from public court records, so some matches are wrong. [See the known error](validation/README.md#judge-matching-a-known-error). The statistics on similar defendants do not depend on those matches.
 - In five cases the judge was not in the Just Metrics lookup, so the AI had only district and national figures.
 - The list of 45 covers 650 of the 702 non-standard reasons cited in these cases. The other 52 were not scored.
 - On reasons, the AI mostly passed along what Just Metrics gave it. The tool's own first five, with no AI, caught 50.8%.

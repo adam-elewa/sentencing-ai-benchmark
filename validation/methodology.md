@@ -66,9 +66,19 @@ This makes the MCP's answers more useful for a client, but it means a difference
 
 To repeat these checks you need the records themselves. You can build them from the Commission's [public datafiles](https://www.ussc.gov/research/datafiles/commission-datafiles), or ask us for access.
 
+## Docket matching
+
+1. **Cases.** We searched CourtListener for free New Jersey plea agreements that mention a guidelines offense level, and retrieved 401. We joined them to our matched cases by PACER case number, which gave 77 cases from fiscal years 2012 to 2025.
+2. **Reading.** We recorded the guideline and agreed offense level from each agreement before looking at our own figures. 74 gave a level. Where an agreement gave alternatives, either one counted as agreeing.
+3. **Comparing.** We compared them with the Commission's final guideline (`GDLINEHI`) and offense level (`XFOLSOR`). We reread the agreements that differed and corrected three guidelines and one level that we had first recorded wrongly or incompletely.
+4. **Chance.** We measured how often other New Jersey cases from the same year with the same prison term had the agreed level. It was about 12%.
+5. **Judges.** We compared our judge with the initials in the case number printed on the agreement. Nationwide, we compared each sentencing date with the judge's dates of service in the Federal Judicial Center's biographical directory, allowing 30 days either way.
+
+We do not publish the case list, because it would identify defendants.
+
 ## What these tests do not show
 
-- **Whether we matched the right judge.** The Commission does not name judges, so there is no published figure to compare with. Check the docket before citing a case.
+- **How often the judge is right.** We know of [one kind of error](README.md#judge-matching-a-known-error) but have not measured the full rate. Check the docket before citing a case.
 - **What the website or AI connection displays.** These tests check the records behind them. We [test the display separately](../DATA.md#checking-the-figures).
 - **An outside opinion.** Just Metrics wrote and ran these tests.
 

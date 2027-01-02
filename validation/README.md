@@ -7,6 +7,7 @@ Lawyers may cite these figures in court, so we compared our records with figures
 | **The Commission's yearly reports**, 2012 to 2025 | **All 4,188 figures match exactly** |
 | **The Commission's national below-range rate** | Within 1.3 percentage points every year |
 | **JSIN**, the Commission's online tool | 7 of 12 profiles match on every figure. The other 5 differ by 1 to 4 people, and by 1 month or 1 percentage point at most |
+| **Public plea agreements**, 77 New Jersey cases | Guideline agrees in 70 of 72, offense level in 60 of 74. No sign of a case matched to the wrong docket |
 
 Results are from January 2, 2027. Just Metrics wrote and ran these tests.
 
@@ -16,7 +17,8 @@ Results are from January 2, 2027. Just Metrics wrote and ran these tests.
 - [Every JSIN figure](results-jsin.md), JSIN's beside ours
 - [The Commission's own PDFs](ussc-reports), unchanged
 - [How we checked](methodology.md): what we compared and which rules we followed
-- [The code](check.py), and the published figures it reads: [yearly](published-yearly.json) and [JSIN](published-jsin.json)
+- [How we checked dockets](methodology.md#docket-matching), using plea agreements
+- [The code](check.py) for the yearly and JSIN checks, and the published figures it reads: [yearly](published-yearly.json) and [JSIN](published-jsin.json)
 
 ## Yearly reports
 
@@ -62,15 +64,48 @@ The below-range rate is the national share of people sentenced below the guideli
 
 We do not know for certain why five differ. Our yearly totals match the published ones, so JSIN may use a slightly revised copy of the data.
 
+## Docket matching
+
+The Commission's records have no names or docket numbers, so we [match them to court dockets](../DATA.md#how-cases-are-matched-to-judges). To test the matching, we read public plea agreements from New Jersey, where they often state the guideline and offense level. Our matching does not use either one, so they are an independent check.
+
+| Compared with the plea agreement | Agrees |
+|---|---:|
+| Guideline | 70 of 72 |
+| Offense level | 60 of 74 (81%) |
+
+- **If the matches were wrong,** the offense level would agree only about 12% of the time.
+- **The two guideline differences** are linked guidelines, where one sends the court to the other.
+- **The 14 level differences** all have the same or a linked guideline. A court can find a different level from the one in the agreement. We could explain some of the 14 from our records, but not all.
+
+This covers one district, and only guilty pleas with a public agreement. It is not a national accuracy rate.
+
+## Judge matching: a known error
+
+**The judge on the docket is not always the judge who imposed the sentence.** When a case is reassigned, the docket can show the new judge, and our records can pick that up.
+
+- **Nationwide:** in about 2,500 of 296,000 cases we could check (0.9%), the judge we list was not serving on that court on the sentencing date. Most look like reassignments. About 250 are two judges with the same name.
+- **In the New Jersey cases:** the judge agreed with the initials on the plea agreement in 64 of 74. Seven were wrong by date. The other three may have been reassigned before sentencing.
+- **The true rate is probably higher than 0.9%.** Dates cannot catch a case that moved between two judges who were both serving.
+- **Newer judges are affected most,** because they take over older cases. For a recently appointed judge, a large share of the cases can be someone else's.
+
+The [JUSTFAIR](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0241381) study, which our method is based on, met a similar problem. It had the right judge in 154 of 157 cases it checked, and in all three errors another judge had become involved after sentencing.
+
+Measuring this properly would take a large and costly review of PACER dockets, which we have not done. Until then:
+
+- **Always check the docket** before citing a case or saying who imposed a sentence.
+- **Treat a judge's figures as a general direction, not an exact record.** Be most careful with new judges and small numbers of cases.
+
+National, circuit and district figures do not use the judge and are not affected.
+
 ## Can I repeat this through the MCP?
 
 No. The Just Metrics MCP (its AI connection) answers narrower questions than the Commission's reports. It matches the mandatory minimum and special enhancements, separates pleas from trials, and combines all years since 2012. Its figures will not add up to the Commission's totals, and its answer for a client will often differ from JSIN's. [See the comparison](methodology.md#why-you-cannot-repeat-these-checks-through-the-mcp).
 
-To repeat these checks you need the records themselves. You can build them from the Commission's [public datafiles](https://www.ussc.gov/research/datafiles/commission-datafiles), or ask us for access.
+To repeat the yearly and JSIN checks you need the records themselves. You can build them from the Commission's [public datafiles](https://www.ussc.gov/research/datafiles/commission-datafiles), or ask us for access.
 
 ## What this does not show
 
-- **Whether we matched the right judge.** The Commission does not name judges, so there is no published figure to compare with. See [how cases are matched to judges](../DATA.md).
+- **How often the judge is right.** We know of [one kind of error](#judge-matching-a-known-error) but have not measured the full rate.
 - **What the website or AI connection displays.** These tests check the records behind them. We [test the display separately](../DATA.md#checking-the-figures).
 
 ## Research access
