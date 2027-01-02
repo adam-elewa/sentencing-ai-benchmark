@@ -1,19 +1,41 @@
-# Just Metrics: methods, data and AI test results
+# Just Metrics: methods, data and test results
 
-[Just Metrics](https://justmetrics.adamelewa.com) provides federal sentencing statistics, including figures by judge, to lawyers and the AI tools they use. This repository explains how it works and reports two tests of whether it helps an AI with federal sentencing.
+[Just Metrics](https://justmetrics.adamelewa.com) provides federal sentencing statistics, including figures by judge, to lawyers and the AI tools they use. This repository explains how it works, checks its data against the Sentencing Commission's published figures, and tests whether it helps an AI with federal sentencing.
 
-- [METHOD.md](METHOD.md): how the tests were run and scored, and the formula behind the list of judges' reasons
-- [DATA.md](DATA.md): where the data comes from, how cases are matched to judges, match rates by offense and year, and how the figures are checked
-- [RULES.md](RULES.md): the rules for both tests
+| Question | Result | Details |
+|---|---|---|
+| **Is the data right?** | All 4,188 figures we compared with the Commission's yearly reports match exactly | [Data checks](validation/README.md) |
+| **Does it help AI predict a judge's reasons?** | The AI caught 51% of the reasons judges cited, up from 38% without Just Metrics | [Test 1](#1-judges-reasons) |
+| **Does it help AI get sentencing statistics right?** | The AI's average miss on the below-range rate fell from 8.8 points to zero | [Test 2](#2-sentencing-statistics) |
 
-## The tests
+It did not clearly help the AI predict an individual defendant's sentence. See [Test 2](#2-sentencing-statistics) and [Limits](#limits).
+
+**Read more**
+
+- [Data checks](validation/README.md): our figures beside the Commission's, with its PDFs and our code
+- [DATA.md](DATA.md): where the data comes from, how cases are matched to judges, and match rates by offense and year
+- [METHOD.md](METHOD.md): how the AI tests were run and scored, and the formula behind the list of judges' reasons
+- [RULES.md](RULES.md): the rules for both AI tests
+
+## Is the data right?
+
+We compared our records with figures the Sentencing Commission publishes.
+
+| Compared with | Result |
+|---|---|
+| The Commission's yearly reports, 2012 to 2025 | All 4,188 figures match exactly |
+| JSIN, the Commission's online tool | 7 of 12 profiles match on every figure. The other 5 differ by 1 to 4 people, and by 1 month or 1 percentage point at most |
+
+**[See the data checks](validation/README.md)**, with every figure, the Commission's PDFs and our code. They do not cover how often we matched the right judge, because the Commission does not name judges.
+
+## The AI tests
 
 Both tests use the same 200 real cases. In each one, we asked the same AI the same questions twice: once alone, and once with Just Metrics.
 
 1. **Judge's reasons.** Which reasons will this judge cite for going below the guideline range?
 2. **Sentencing statistics.** What usually happens to people with this client's profile?
 
-## Results
+## AI test results
 
 ### 1. Judge's reasons
 
@@ -62,7 +84,7 @@ The AI gave three numbers for each case. This is how far off they were on averag
 - **An example:** a firearms case in Indiana (§2K2.1, offense level 27, criminal history category V, no mandatory minimum, range of 120 to 150 months). Of 271 similar defendants, 56% were sentenced below the range and the median sentence was 108 months. The AI alone said 47% and 120 months. With Just Metrics it gave the correct figures. We chose this case because its misses were closest to the average.
 - **This defendant's own sentence:** no clear gain. The 1.8-month difference could be chance (95% interval: 4.4 months better to 0.9 months worse).
 
-## How it worked
+## How the AI tests worked
 
 - **Cases:** guilty pleas from fiscal years 2024-2025, sentenced below the range, with no cooperation motion and no immigration cases. The judge had to have at least 10 earlier matched cases. The 200 were drawn from 10,453 eligible cases by a fixed formula, which `score.py` checks.
 - **What the AI was told:** judge, court, guideline, offense level, criminal history, age, dependents, and whether the client was detained. The statistics test also gave the guideline range, mandatory minimum and special enhancements. Both versions always got the same facts.
@@ -74,7 +96,7 @@ The AI gave three numbers for each case. This is how far off they were on averag
 
 The full rules are in [RULES.md](RULES.md). [METHOD.md](METHOD.md) has the filters, the formula behind the Just Metrics list of reasons, and how the scoring works.
 
-## Check it yourself
+## Check the AI tests yourself
 
 `python3 score.py` recomputes the figures above in under a minute, including the correct answers for the statistics test. It needs only Python 3.
 
@@ -90,21 +112,6 @@ The full rules are in [RULES.md](RULES.md). [METHOD.md](METHOD.md) has the filte
 | `data/statistics-answers.csv` | The 400 AI answers about statistics, with cost and tools used |
 | `data/past-cases.csv` | The 104,993 similar past cases behind the correct answers |
 
-## Is the underlying data right?
-
-We also compare our records with figures the Sentencing Commission publishes.
-
-| Compared with | Result |
-|---|---|
-| The Commission's yearly reports, 2012 to 2025 | All 4,188 figures match exactly |
-| JSIN, the Commission's online tool | 7 of 12 profiles match on every figure. The other 5 differ by 1 to 4 people, and by 1 month or 1 percentage point at most |
-
-[How we checked](validation/methodology.txt) · [Every yearly figure](validation/results-yearly.txt) · [Every JSIN figure](validation/results-jsin.txt) · [The Commission's PDFs](validation/ussc-reports) · [Code](validation/check.py)
-
-These checks do not cover how often we matched the right judge, because the Commission does not name judges.
-
-**Research access:** academics and prospective partners can ask for access to test Just Metrics directly. Email adam@justmetrics.org.
-
 ## Try it with Just Metrics
 
 To connect your own AI assistant and test it, follow the setup steps at **https://justmetrics.org/mcp**. They cover Claude, Claude Code, ChatGPT and other apps that support MCP.
@@ -115,9 +122,13 @@ To run the scripts here with Just Metrics, set `JUSTMETRICS_MCP_URL` to `https:/
 
 Your results will not match ours exactly. The live service has data through fiscal year 2025, which includes these 200 cases. Our tests used a copy that stopped at fiscal year 2023.
 
+## Research access
+
+Academics and prospective partners can ask for access to test Just Metrics directly, including a version that hides data after fiscal year 2023, as in our tests. Email adam@justmetrics.org and say what you would like to test.
+
 ## Limits
 
-- Neither test shows that using Just Metrics leads to lower sentences or better submissions.
+- Neither AI test shows that using Just Metrics leads to lower sentences or better submissions.
 - Just Metrics is a lookup tool, so near-zero misses on the statistics are what it should produce. They show that its figures match the Commission's records and that the AI passes them on correctly.
 - Every test case ended below the range with at least one listed reason. The tests do not predict whether a judge will go below.
 - The Sentencing Commission does not name the judge. Just Metrics infers the judge from public court records, so some matches may be wrong. The statistics on similar defendants do not depend on those matches.
@@ -125,8 +136,8 @@ Your results will not match ours exactly. The live service has data through fisc
 - The list of 45 covers 650 of the 702 non-standard reasons cited in these cases. The other 52 were not scored.
 - On reasons, the AI mostly passed along what Just Metrics gave it. The tool's own first five, with no AI, caught 50.8%.
 - The AI sometimes asked for Just Metrics tools that the tests did not allow. Those requests were refused.
-- Just Metrics designed and ran these tests, on one AI model.
-- We tested a copy of Just Metrics with data only through fiscal year 2023, so it could not look up the answers. The live service includes those cases, so results on it will differ. On request, we can set up research access that hides data after fiscal year 2023: adam@justmetrics.org.
+- Just Metrics designed and ran all of these tests. The AI tests used one AI model.
+- We tested a copy of Just Metrics with data only through fiscal year 2023, so it could not look up the answers. The live service includes those cases, so results on it will differ.
 
 ## Privacy
 
