@@ -71,10 +71,12 @@ To repeat these checks you need the records themselves. You can build them from 
 1. **Cases.** We searched CourtListener for free New Jersey plea agreements that mention a guidelines offense level, and retrieved 401. We joined them to our matched cases by PACER case number, which gave 77 cases from fiscal years 2012 to 2025. We did the same for Colorado, which gave 380 agreements and 168 matched cases, and read 80 of those in a random order fixed in advance.
 2. **Reading.** We recorded the guideline and agreed offense level from each agreement before looking at our own figures. In New Jersey, 74 gave a level. In Colorado, all 80 did, or gave a range that implies one, and 79 gave a criminal history category. Where an agreement gave alternatives, either one counted as agreeing.
 3. **Comparing.** We compared them with the Commission's final guideline (`GDLINEHI`) and offense level (`XFOLSOR`). We reread the agreements that differed and corrected three guidelines and one level that we had first recorded wrongly or incompletely. In Colorado we reread the agreements with the largest or least expected differences. That added a guideline we had missed in two cases, and in one case the level before an agreed 16-level upward variance. Before those corrections, Colorado agreed on 75 of 78 guidelines and 56 of 78 levels. Two Colorado cases have no guideline or level in the Commission's data, because the only count was a firearm count with a fixed term.
-4. **Chance.** We measured how often other New Jersey cases from the same year with the same prison term had the agreed level. It was about 12%. In Colorado it was about 11% for the level, 23% for the guideline, 28% for the criminal history category and 4% for all three.
+4. **Chance.** We measured how often other New Jersey cases from the same year with the same prison term had the agreed level. It was about 12%. In Colorado it was about 11% for the level, 23% for the guideline, 28% for the criminal history category, 16% for the range and 4% for the guideline, level and category together.
 5. **Judges.** We compared our judge with the initials in the case number printed on the agreement. Nationwide, we compared each sentencing date with the judge's dates of service in the Federal Judicial Center's biographical directory, allowing 30 days either way.
 
-We do not publish the case list, because it would identify defendants.
+The [list of agreements](plea-agreements.md) links to each one on CourtListener. We left six out for privacy. They are still counted in the results.
+
+**Ranges.** We looked up each agreement's offense level and criminal history category in the sentencing table and compared that range with the Commission's range before any mandatory minimum or maximum (`XMINSOR`, `XMAXSOR`). Nationwide, we made the same comparison for every record from 2012 to 2025 that has a level, a category and a range.
 
 ## What these tests do not show
 

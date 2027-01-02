@@ -7,6 +7,7 @@ Lawyers may cite these figures in court, so we compared our records with figures
 | **The Commission's yearly reports**, 2012 to 2025 | **All 4,188 figures match exactly** |
 | **The Commission's national below-range rate** | Within 1.3 percentage points every year |
 | **JSIN**, the Commission's online tool | 7 of 12 profiles match on every figure. The other 5 differ by 1 to 4 people, and by 1 month or 1 percentage point at most |
+| **The sentencing table** | 949,539 of our 950,895 guideline ranges (99.9%) are the range the table gives for that offense level and criminal history |
 | **Public plea agreements**, 157 New Jersey and Colorado cases | Guideline agrees in 147 of 150, offense level in 117 of 152. No sign of a case matched to the wrong docket |
 
 Results are from January 2, 2027. Just Metrics wrote and ran these tests.
@@ -18,6 +19,7 @@ Results are from January 2, 2027. Just Metrics wrote and ran these tests.
 - [The Commission's own PDFs](ussc-reports), unchanged
 - [How we checked](methodology.md): what we compared and which rules we followed
 - [How we checked dockets](methodology.md#docket-matching), using plea agreements
+- [The plea agreements](plea-agreements.md), with links to CourtListener
 - [The code](check.py) for the yearly and JSIN checks, and the published figures it reads: [yearly](published-yearly.json) and [JSIN](published-jsin.json)
 
 ## Yearly reports
@@ -68,17 +70,24 @@ We do not know for certain why five differ. Our yearly totals match the publishe
 
 The Commission's records have no names or docket numbers, so we [match them to court dockets](../DATA.md#how-cases-are-matched-to-judges). To test the matching, we read public plea agreements from New Jersey and Colorado, where they often state the guideline and offense level. Colorado's also estimate the criminal history category. Our matching does not use any of these, so they are an independent check.
 
+The guideline range matters most, because it is what a below-range sentence is measured against. It comes from the offense level and the criminal history category, so it agrees only when both do.
+
 | Agrees with the plea agreement | New Jersey, 77 cases | Colorado, 80 cases | If the matches were wrong |
 |---|---:|---:|---:|
+| **Guideline range** | Not compared | **55 of 77 (71%)** | About 16% |
 | Guideline | 70 of 72 | 77 of 78 | About 23% (Colorado) |
 | Offense level | 60 of 74 (81%) | 57 of 78 (73%) | 11% to 12% |
 | Criminal history category | Not compared | 70 of 79 (89%) | About 28% |
-| All three | Not compared | 51 of 77 (66%) | About 4% |
+| Guideline, level and history together | Not compared | 51 of 77 (66%) | About 4% |
 
+- **The 22 range differences are not 22 errors.** An agreement gives the lawyers' estimate before sentencing. Our range is the one the Commission recorded afterward.
+- **New Jersey ranges** are not compared, because those agreements usually leave the criminal history category open.
 - **The three guideline differences** are between closely related guidelines, such as drug offenses and drug offenses near a school.
 - **The 35 level differences** all have the same or a related guideline. An agreement is an estimate, and the court can find a different level. We could explain some of the differences from our records, but not all.
 - **The nine criminal history differences** are one or two categories apart. Colorado agreements say the category is tentative until the court reviews the defendant's record.
-- **No Colorado case differed on all three.**
+- **No Colorado case differed on guideline, level and history at once.**
+
+**[See the agreements](plea-agreements.md)**, with a link to each one on CourtListener.
 
 This covers two districts, and only guilty pleas with a public agreement. It is not a national accuracy rate.
 
