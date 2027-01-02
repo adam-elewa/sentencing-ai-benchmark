@@ -112,7 +112,7 @@ National, circuit and district figures do not use the judge and are not affected
 
 ## Can I repeat this through the MCP?
 
-No. The Just Metrics MCP (its AI connection) answers narrower questions than the Commission's reports. It matches the mandatory minimum and special enhancements, separates pleas from trials, and combines all years since 2012. Its figures will not add up to the Commission's totals, and its answer for a client will often differ from JSIN's. [See the comparison](methodology.md#why-you-cannot-repeat-these-checks-through-the-mcp).
+No. The Just Metrics MCP (its AI connection) answers narrower questions than the Commission's reports. It matches the mandatory minimum and special enhancements, and separates pleas from trials. Its quick lookups combine all years since 2012. Reports on a saved case can be limited to chosen years or show trends by year, but only for that client’s profile. Its figures will not add up to the Commission's totals, and its answer for a client will often differ from JSIN's. [See the comparison](methodology.md#why-you-cannot-repeat-these-checks-through-the-mcp).
 
 To repeat the yearly and JSIN checks you need the records themselves. You can build them from the Commission's [public datafiles](https://www.ussc.gov/research/datafiles/commission-datafiles), or ask us for access.
 

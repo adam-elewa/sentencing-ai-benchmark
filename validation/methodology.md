@@ -60,7 +60,7 @@ The Just Metrics MCP (its AI connection) answers narrower questions than the Com
 |---|---|---|
 | **Who is counted** | Yearly reports: everyone sentenced. JSIN: everyone with the same guideline, offense level and criminal history | People like one client: also the same mandatory minimum and special enhancements |
 | **Pleas and trials** | JSIN counts them together | Kept separate |
-| **Years** | Yearly reports: one year. JSIN: five years | All years since 2012 together |
+| **Years** | Yearly reports: one year. JSIN: five years | Quick lookups: all years since 2012 together. Reports on a saved case: chosen years, or trends by year |
 
 This makes the MCP's answers more useful for a client, but it means a difference from JSIN is expected and is not an error.
 
