@@ -88,11 +88,11 @@ Lawyers may cite these numbers in court, so we test them. The tests calculate ea
 
 | Checked against | Coverage | Result |
 |---|---|---|
-| **The Commission's published yearly reports** | Pleas and trials in all 94 districts for 14 years, plus sentence types and lengths | All 4,246 figures match exactly |
+| **The Commission's published yearly reports** | Pleas and trials in all 94 districts for 14 years, plus sentence types and lengths | All 4,188 figures match exactly |
 | **JSIN, the Commission's online tool** | 12 offense profiles, using JSIN's own rules | 7 match on every figure. 5 differ by 1 to 4 people, and by a month at most |
 | **Our own raw records** | 17 sample cases on the web page, in the PDF and through the AI connection | All 23,445 checks pass |
 
-Results are from December 31, 2026. These are our own tests, not an outside audit.
+The code, method and every figure for the first two checks are in [`validation/`](validation/methodology.txt). Those results are from January 2, 2027, and the third is from December 31, 2026. These are our own tests, not an outside audit.
 
 They do not measure how often the judge is right. The JUSTFAIR authors checked 157 of their matches and had the right judge in 154. We have not done the same check on ours, so look at the docket before citing a case.
 

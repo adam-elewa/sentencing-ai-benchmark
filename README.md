@@ -90,6 +90,21 @@ The full rules are in [RULES.md](RULES.md). [METHOD.md](METHOD.md) has the filte
 | `data/statistics-answers.csv` | The 400 AI answers about statistics, with cost and tools used |
 | `data/past-cases.csv` | The 104,993 similar past cases behind the correct answers |
 
+## Is the underlying data right?
+
+We also compare our records with figures the Sentencing Commission publishes.
+
+| Compared with | Result |
+|---|---|
+| The Commission's yearly reports, 2012 to 2025 | All 4,188 figures match exactly |
+| JSIN, the Commission's online tool | 7 of 12 profiles match on every figure. The other 5 differ by 1 to 4 people, and by 1 month or 1 percentage point at most |
+
+[How we checked](validation/methodology.txt) · [Every yearly figure](validation/results-yearly.txt) · [Every JSIN figure](validation/results-jsin.txt) · [The Commission's PDFs](validation/ussc-reports) · [Code](validation/check.py)
+
+These checks do not cover how often we matched the right judge, because the Commission does not name judges.
+
+**Research access:** academics and prospective partners can ask for access to test Just Metrics directly. Email adam@justmetrics.org.
+
 ## Try it with Just Metrics
 
 To connect your own AI assistant and test it, follow the setup steps at **https://justmetrics.org/mcp**. They cover Claude, Claude Code, ChatGPT and other apps that support MCP.
