@@ -12,10 +12,10 @@ Results are from January 2, 2027. Just Metrics wrote and ran these tests.
 
 ## See for yourself
 
-- [Every yearly figure](results-yearly.txt), the Commission's beside ours
-- [Every JSIN figure](results-jsin.txt), JSIN's beside ours
+- [Every yearly figure](results-yearly.md), the Commission's beside ours
+- [Every JSIN figure](results-jsin.md), JSIN's beside ours
 - [The Commission's own PDFs](ussc-reports), unchanged
-- [Method](methodology.txt): what we compared and which rules we followed
+- [How we checked](methodology.md): what we compared and which rules we followed
 - [The code](check.py), and the published figures it reads: [yearly](published-yearly.json) and [JSIN](published-jsin.json)
 
 ## Yearly reports
@@ -62,7 +62,11 @@ The below-range rate is the national share of people sentenced below the guideli
 
 We do not know for certain why five differ. Our yearly totals match the published ones, so JSIN may use a slightly revised copy of the data.
 
-Just Metrics itself gives narrower answers than JSIN. For example, it separates pleas from trials. Its answer for a client will often differ from JSIN's for that reason.
+## Can I repeat this through the MCP?
+
+No. The Just Metrics MCP (its AI connection) answers narrower questions than the Commission's reports. It matches the mandatory minimum and special enhancements, separates pleas from trials, and combines all years since 2012. Its figures will not add up to the Commission's totals, and its answer for a client will often differ from JSIN's. [See the comparison](methodology.md#why-you-cannot-repeat-these-checks-through-the-mcp).
+
+To repeat these checks you need the records themselves. You can build them from the Commission's [public datafiles](https://www.ussc.gov/research/datafiles/commission-datafiles), or ask us for access.
 
 ## What this does not show
 
@@ -71,6 +75,6 @@ Just Metrics itself gives narrower answers than JSIN. For example, it separates 
 
 ## Research access
 
-Academics and prospective partners can ask for access to test Just Metrics directly. Email adam@justmetrics.org and say what you would like to test.
+Academics and prospective partners can ask for access to repeat these checks or to test Just Metrics directly. Email adam@justmetrics.org and say what you would like to test.
 
 [Back to the main page](../README.md)

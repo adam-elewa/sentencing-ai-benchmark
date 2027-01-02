@@ -1,7 +1,7 @@
 """Compare the records behind Just Metrics with figures published by the U.S. Sentencing Commission.
 
-    python3 check.py yearly RECORDS_FOLDER     the Commission's yearly reports
-    python3 check.py jsin RECORDS_FOLDER       JSIN, the Commission's online tool
+    python3 check.py yearly RECORDS_FOLDER > results-yearly.md     the Commission's yearly reports
+    python3 check.py jsin RECORDS_FOLDER > results-jsin.md         JSIN, the Commission's online tool
 
 RECORDS_FOLDER holds one CSV per fiscal year (2012.csv ... 2025.csv), one row per person sentenced, using the
 Commission's own variable names. COOP is 1 if any reason code (REAS1, REAS2, ...) is 19, a cooperation motion.
@@ -75,14 +75,14 @@ def yearly(folder):
 
     for year, p in published["years"].items():
         rows = load(folder, year)
-        lines.append(f"\nFISCAL YEAR {year}   {len(rows):,} people   {p['source']}")
-        lines.append(f"  {'':<52}{'Commission':>11}{'Ours':>9}")
+        before = total, same
+        by_scope, by_place = [], []
 
-        def compare(name, theirs, ours):
+        def compare(theirs, ours):
             nonlocal total, same
             total += 1
             same += ours == theirs
-            lines.append(f"  {name:<52}{theirs:>11,}{ours:>9,}{'' if ours == theirs else '   DIFFERENT'}")
+            return f"{theirs:,} | {ours:,}" if ours == theirs else f"{theirs:,} | **{ours:,} (different)**"
 
         by_district = {}
         for r in rows:
@@ -92,16 +92,15 @@ def yearly(folder):
                 n[1 if r["DISPOSIT"] <= 2 else 2] += 1
         for name, theirs in p["districts"].items():
             ours = by_district.get(districts[name], [0, 0, 0])
-            for i, what in enumerate(["people", "pleas", "trials"]):
-                compare(f"{name}, {what}", theirs[i], ours[i])
+            by_place.append(f"| {name} | " + " | ".join(compare(t, o) for t, o in zip(theirs, ours)) + " |")
 
         for scope, title, group in [("national", "Nation", rows), ("circuit", "Third Circuit", [r for r in rows if r["MONCIRC"] == THIRD_CIRCUIT])]:
             theirs = p["types"][scope]
             kinds = [(1, "prison only"), (2, "prison and alternatives"), (3, "probation and alternatives"), (4, "probation only"), (0, "fine only")][: len(theirs) - 1]
             counts = [sum(r["SENTIMP"] == k for r in group) for k, _ in kinds]
-            compare(f"{title}, people with a sentence type", theirs[0], sum(counts))
+            by_scope.append(f"| {title} | People with a sentence type | {compare(theirs[0], sum(counts))} |")
             for (_, name), want, got in zip(kinds, theirs[1:], counts):
-                compare(f"{title}, {name}", want, got)
+                by_scope.append(f"| {title} | {name.capitalize()} | {compare(want, got)} |")
             # Through 2017 the report gives prison terms, with no 470-month limit. From 2018 it gives whole sentences.
             kind = p["length"]["kind"]
             if kind == "imprisonment":
@@ -109,22 +108,29 @@ def yearly(folder):
             else:
                 months = [whole_sentence(r) for r in group if r["SENTIMP"] is not None and not (length_unknown(r) and not (r["ALTMO"] or 0) > 0)]
             mean, median, people = p["length"][scope]
-            compare(f"{title}, people with a {kind} length", people, len(months))
-            compare(f"{title}, average {kind} (months)", mean, rounded(statistics.fmean(months)))
-            compare(f"{title}, median {kind} (months)", median, rounded(statistics.median(months)))
+            by_scope.append(f"| {title} | People with a length recorded | {compare(people, len(months))} |")
+            by_scope.append(f"| {title} | Average {kind}, months | {compare(mean, rounded(statistics.fmean(months)))} |")
+            by_scope.append(f"| {title} | Median {kind}, months | {compare(median, rounded(statistics.median(months)))} |")
+
+        lines += [f"\n## Fiscal year {year}\n", f"{len(rows):,} people. **{same - before[1]} of {total - before[0]} figures match.** [The Commission's report](ussc-reports/{year}-third-circuit-packet.pdf)\n",
+                  "<details>\n<summary>Sentence types and lengths</summary>\n", "| Area | Figure | Commission | Ours |\n|---|---|---:|---:|", *by_scope, "\n</details>\n",
+                  "<details>\n<summary>People, pleas and trials in all 94 districts</summary>\n",
+                  "| District | People: Commission | Ours | Pleas: Commission | Ours | Trials: Commission | Ours |\n|---|---:|---:|---:|---:|---:|---:|", *by_place, "\n</details>"]
 
         people, within, above = p["range"]
         ranged = [r for r in rows if r["GLMIN"] is not None]
         rates.append((year, 100 * (people - within - above) / people, 100 * sum(map(below_range, ranged)) / len(ranged)))
 
-    print(f"{same:,} of {total:,} published figures match exactly.\n")
-    print("SHARE SENTENCED BELOW THE RANGE, NATION")
-    print("Close, not equal. The Commission also uses the court's stated reasons and leaves out incomplete files.\n")
-    print(f"  {'Year':<8}{'Commission':>11}{'Ours':>9}{'Gap':>9}")
+    print("# Yearly reports: every figure\n")
+    print(f"**{same:,} of {total:,} figures match exactly.** Open a year to see the Commission's figures beside ours.\n")
+    print("[Data checks](README.md) · [How we checked](methodology.md) · [JSIN results](results-jsin.md)\n")
+    print("Jump to: " + " · ".join(f"[{year}](#fiscal-year-{year})" for year, _, _ in rates))
+    print("\n## Share sentenced below the range, nation\n")
+    print("These should be close, not equal. The Commission also uses the court's stated reasons and leaves out incomplete files.\n")
+    print("| Fiscal year | Commission | Ours | Gap, in points |\n|---|---:|---:|---:|")
     for year, theirs, ours in rates:
-        print(f"  {year:<8}{theirs:>10.1f}%{ours:>8.1f}%{ours - theirs:>+9.1f}")
-    print(f"\n  Widest gap: {max(abs(o - t) for _, t, o in rates):.1f} percentage points.")
-    print("\nEVERY FIGURE")
+        print(f"| {year} | {theirs:.1f}% | {ours:.1f}% | {ours - theirs:+.1f} |")
+    print(f"\nThe widest gap is {max(abs(o - t) for _, t, o in rates):.1f} percentage points.")
     print("\n".join(lines))
     return same == total
 
@@ -152,17 +158,19 @@ def jsin(folder):
         ours = {"everyone": len(everyone), "cases": len(cases), "prison": len(prison), "prisonPct": 100 * len(prison) / len(cases),
                 "prisonAvg": statistics.fmean(prison), "prisonMed": statistics.median(prison), "lengthCases": len(lengths),
                 "lengthAvg": statistics.fmean(lengths), "lengthMed": statistics.median(lengths)}
-        lines.append(f"\n{p['name']}\n  Guideline {p['guideline']}, offense level {p['level']}, criminal history {p['history']}, fiscal years {first}-{last}")
-        lines.append(f"  {'':<40}{'JSIN':>8}{'Ours':>8}")
-        exact = True
+        table, before = [], same
         for key, name in FIGURES.items():
             theirs, mine = p["jsin"][key], rounded(ours[key])
             total += 1
             same += mine == theirs
-            exact &= mine == theirs
-            lines.append(f"  {name:<40}{theirs:>8,}{mine:>8,}{'' if mine == theirs else f'   differs by {abs(mine - theirs)}'}")
-        clean += exact
-    print(f"{same} of {total} figures match exactly. {clean} of {len(published)} profiles match on every figure.")
+            table.append(f"| {name} | {theirs:,} | {mine:,} | {'Yes' if mine == theirs else f'Differs by {abs(mine - theirs)}'} |")
+        clean += same - before == len(FIGURES)
+        lines += [f"\n## {p['name']}\n", f"Guideline §{p['guideline']}, offense level {p['level']}, criminal history category {'I II III IV V VI'.split()[p['history'] - 1]}, fiscal years {first} to {last}. **{same - before} of {len(FIGURES)} figures match.**\n",
+                  "| Figure | JSIN | Ours | Match |\n|---|---:|---:|---|", *table]
+    print("# JSIN: every figure\n")
+    print(f"**{same} of {total} figures match exactly.** {clean} of {len(published)} profiles match on every figure.\n")
+    print("[Data checks](README.md) · [How we checked](methodology.md) · [Yearly results](results-yearly.md)\n")
+    print("JSIN's cooperation rule leaves out a cooperation case only when the prison term was below the range.")
     print("\n".join(lines))
     return True
 
