@@ -5,13 +5,16 @@
 | Question | Result | Details |
 |---|---|---|
 | **Is the data right?** | All 4,188 figures we compared with the Commission's yearly reports match exactly | [Data checks](validation/README.md) |
-| **Are cases matched to the right docket?** | The guideline in our records agrees with the public plea agreement in 147 of 150 cases | [Docket matching](validation/README.md#docket-matching) |
+| **Are cases matched to the right docket?** | We checked 157 cases against their plea agreements. The guideline agreed in 147 of the 150 we could compare, and we found no sign of a wrong match | [Docket matching](validation/README.md#docket-matching) |
+| **Is the judge right?** | Usually, but not always. Our judge agreed with the judge's initials on the plea agreement in 95 of 106 cases. The main known cause of error is a case reassigned to a new judge | [Judge matching](validation/README.md#judge-matching-a-known-error) |
 | **Does it help AI predict a judge's reasons?** | The AI caught 51% of the reasons judges cited, up from 38% without Just Metrics | [Test 1](#1-judges-reasons) |
 | **Does it help AI get sentencing statistics right?** | The AI's average miss on the below-range rate fell from 8.8 points to zero | [Test 2](#2-sentencing-statistics) |
 
 Just Metrics did not clearly help the AI predict an individual defendant's sentence. See [Test 2](#2-sentencing-statistics) and [Limits](#limits).
 
-**How we identify the judge.** The Commission's data does not name the judge. We match its records to court dockets, using a method based on [JUSTFAIR](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0241381), a peer-reviewed study. JUSTFAIR's authors checked 157 of their own matches by hand and had the right judge in 154. We tested our docket matching against [public plea agreements](validation/plea-agreements.md) in New Jersey and Colorado. We have not measured how often our judge is right, and we know of [one kind of error](validation/README.md#judge-matching-a-known-error), so check the docket before relying on a single case.
+**How we match dockets and judges.** The Commission's data does not include the docket number or the judge. We match its records to public court dockets, and take the judge from the docket. The method is based on [JUSTFAIR](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0241381), a peer-reviewed study whose authors checked 157 of their own matches and had the right judge in 154.
+
+**How we tested it.** We read [public plea agreements](validation/plea-agreements.md) from New Jersey and Colorado and compared them with our records. That supports the docket matching. It is too small a test to give an accuracy rate for judges nationwide, which would take a large and costly review of PACER. So treat a judge's figures as a general direction, and check the docket before relying on a single case.
 
 **Read more**
 
